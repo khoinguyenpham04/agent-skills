@@ -14,6 +14,7 @@ description: |
   - Doing work: writing or editing code, commits, PRs, reviews, refactors, debugging to a fix, file generation
   - Routine end-of-task reports or status updates
   - Quick factual lookups, opinions or verdicts ("should I", "honest take")
+disable-model-invocation: true
 ---
 
 # Learn

@@ -33,7 +33,7 @@ That's it — `setup.sh` links every skill in `skills/` into the skills dir of e
 ### Where each skill comes from
 
 - **In `.skill-lock.json`** — installed with `npx skills`; `npx skills update` refreshes them.
-- **pstack** (55 skills: `poteto-mode`, `principle-*`, `arena`, `swarm`, …) — vendored from [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack); the version is in `plugins/pstack/plugin.json`. `npx skills update` doesn't touch them; update by hand (below).
+- **pstack** (59 skills: `poteto-mode`, `principle-*`, `arena`, `swarm`, …) — vendored from [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack); the version is in `plugins/pstack/plugin.json`. `npx skills update` doesn't touch them; update by hand (below).
 - **Everything else not in the lock** (`adversarial-review`, `drop-deploy`, `emdash-social-posts`, `basin`, `cf-cli`, `gateway-workers`, `sandbox-*`, `workers-profiling`, …) — custom or copied in by hand; edit in place.
 
 ### Update pstack

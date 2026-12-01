@@ -694,6 +694,16 @@
       "skillFolderHash": "7da3d47af274c796c2f9f599db70619e1a3a734f",
       "installedAt": "2026-11-19T21:12:42.931Z",
       "updatedAt": "2026-11-19T21:12:42.931Z"
+    },
+    "gridlines": {
+      "source": "pritamux/gridlines",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/pritamux/gridlines.git",
+      "commit": "ae393199f0adcc1e09fec3f916444b03bf721d15",
+      "skillPath": "skills/gridlines/SKILL.md",
+      "skillFolderHash": "dceebea887c3b023bd1b080f87fac113652ff1c9",
+      "installedAt": "2026-12-01T15:45:51.258Z",
+      "updatedAt": "2026-12-01T15:45:51.258Z"
     }
   }
 }

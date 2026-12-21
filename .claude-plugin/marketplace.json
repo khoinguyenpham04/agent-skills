@@ -1,0 +1,12 @@
+{
+  "name": "khoinguyenpham04",
+  "owner": { "name": "khoinguyenpham04" },
+  "description": "Personal agent skills.",
+  "plugins": [
+    {
+      "name": "agent-skills",
+      "source": "./",
+      "description": "Every skill in skills/, for Claude Code cloud sessions and Projects."
+    }
+  ]
+}
